@@ -6,7 +6,7 @@ from index import init_db, save_frame
 def run_agent():
     con = init_db()
     con.execute("DELETE FROM frames")
-    with open("data/simulated_frames.json") as f:
+    with open("simulated_frames.json") as f:
         frames = json.load(f)
 
     history, logs, alerts = [], [], []
