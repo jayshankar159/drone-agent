@@ -1,0 +1,10 @@
+[
+  {"frame_id": "F-0001", "timestamp": "2026-01-01 00:01:00", "location": "main gate", "altitude": 25, "battery": 92, "description": "person standing near main gate night"},
+  {"frame_id": "F-0002", "timestamp": "2026-01-01 00:03:00", "location": "main gate", "altitude": 25, "battery": 91, "description": "person still standing near main gate night"},
+  {"frame_id": "F-0003", "timestamp": "2026-01-01 00:07:00", "location": "main gate", "altitude": 25, "battery": 90, "description": "person loitering near main gate night"},
+  {"frame_id": "F-0004", "timestamp": "2026-01-01 12:00:00", "location": "garage", "altitude": 30, "battery": 85, "description": "blue Ford F150 truck at garage"},
+  {"frame_id": "F-0005", "timestamp": "2026-01-01 12:47:00", "location": "gate", "altitude": 28, "battery": 82, "description": "blue Ford F150 truck at gate"},
+  {"frame_id": "F-0006", "timestamp": "2026-01-01 14:00:00", "location": "main gate", "altitude": 25, "battery": 80, "description": "person at main gate daytime visitor"},
+  {"frame_id": "F-0007", "timestamp": "2026-01-01 18:20:00", "location": "driveway", "altitude": 30, "battery": 75, "description": "white SUV at driveway"},
+  {"frame_id": "F-0008", "timestamp": "2026-01-01 02:30:00", "location": "fence", "altitude": 20, "battery": 70, "description": "person crossing fence night unknown bike near fence"}
+]
