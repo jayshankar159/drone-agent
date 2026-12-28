@@ -1,7 +1,7 @@
 import sqlite3
 
 def init_db():
-    con = sqlite3.connect("drone.db", check_same_thread=False)
+    con = sqlite3.connect(":memory:", check_same_thread=False)
     con.execute("""CREATE TABLE IF NOT EXISTS frames
         (frame_id TEXT, timestamp TEXT, location TEXT, objects TEXT, description TEXT, alert TEXT)""")
     return con
